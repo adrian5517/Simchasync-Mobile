@@ -29,7 +29,9 @@
       "expo-secure-store",
       "expo-font",
       "expo-splash-screen",
-      "@react-native-google-signin/google-signin"
+      "@react-native-google-signin/google-signin",
+      "expo-build-properties",
+      "expo-status-bar"
     ],
     "experiments": {
       "typedRoutes": true
